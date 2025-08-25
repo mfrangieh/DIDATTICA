@@ -1,0 +1,38 @@
+{   "DataRoots": {
+                "RawDataRoot" : "/Users/michel/Dev/DATA/",
+                "ProdFolder" : "PROD/",
+                "VelocityModelsFolder": "PROD/VelocityModels/",
+                "CleanDataRoot": "PROD/CleanData/"},
+    
+    "download":{"buffertime":3,
+                "download_chunk_size_in_mb":50,
+                "threads_per_client":3},
+
+    "NetworksProviders":{"IRIS":["G","GE","_GSN","_ARCTIC","_ANTARCTICA","GT","MN","AF","DK","US","C1","C"]},
+
+    "restrictions":{"station":null,
+                    "channel":null,
+                    "location":null,
+                    "reject_channels_with_gaps":"True",
+                    "minimum_length":0.95,
+                    "minimum_interstation_distance_in_m":500000,
+                    "band_priorities":["BH","HH"],
+                    "location_priorities":["00","01","10"],
+                    "sanitize":"True"},
+    
+    "period":{"start": "2025-08-22","end": "2025-08-23"},
+    
+    "components":"Z",
+
+    "VelocityModel":"ak135-f-average.m",
+
+    "phase":"P",
+
+    "kind":"phy",
+
+    "RealOutput":"VEL",
+    
+    "source":{"t0":"2025-08-22 02:16:19","lon":-61.821,"lat":-60.186,"depth":10.8},
+    
+    "figures":{"day2read":"2025-07-30","NetSta":"G.INU","kind":"raw","dpi":500}
+}
